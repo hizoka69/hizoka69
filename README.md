@@ -22,7 +22,7 @@
 
 - Estudiante de **Ingeniería Civil Informática** en la **Universidad Católica del Maule (UCM)**.
 - **Staff** Universidad Católica del Maule.
-- **Presidente del Centro de Estudiantes** de Ingeniería Civil Informática (UCM).
+- **Presidente actual del Centro de Estudiantes** de Ingeniería Civil Informática (UCM).
 - Como hobby y emprendimiento personal, manejo **Hzz Parfum**, mi catálogo web de perfumería ([hizoka69.github.io](https://hizoka69.github.io/) · [@hzz.parfum](https://www.instagram.com/hzz.parfum/)).
 
 ## Proyectos destacados
@@ -49,10 +49,8 @@
 | **[karaoke-studio-web](https://github.com/hizoka69/karaoke-studio-web)** | Landing page y centro de descargas conectado en tiempo real a GitHub Releases API, con demo interactiva del reproductor a 60 FPS. | `HTML` `CSS` `JavaScript` `Vercel` | [karaokstudio.vercel.app](https://karaokstudio.vercel.app) |
 | **[Hzz Parfum](https://hizoka69.github.io/)** | Catálogo web interactivo para mi emprendimiento de perfumes con filtros, modo oscuro, fichas de notas olfativas y cotización en PDF (`jsPDF`). | `HTML` `CSS` `JavaScript` `jsPDF` | [hizoka69.github.io](https://hizoka69.github.io/) |
 | **[ucm-staff-portal](https://github.com/hizoka69/ucm-staff-portal)** | Portal web full-stack con frontend en React/Vite, backend en Python y base de datos SQL. | `React` `Vite` `Python` `SQL` | [ucm-staff-portal.vercel.app](https://ucm-staff-portal.vercel.app) |
-| **[remates-offline](https://github.com/hizoka69/remates-offline)** | Gestor de remates con análisis asistido por IA (`Groq`), exportación de reportes PDF (`jsPDF`) y envío por correo con funciones serverless. | `JavaScript` `Groq SDK` `jsPDF` `Vercel` | [remates-offline.vercel.app](https://remates-offline.vercel.app) |
-| **[tracker-animanga](https://github.com/hizoka69/tracker-animanga)** | Plataforma web minimalista y rápida para explorar catálogos y gestionar seguimiento de anime y manga. | `HTML` `CSS` `JavaScript` | [tracker-animanga.vercel.app](https://tracker-animanga.vercel.app) |
-| **[estudio](https://github.com/hizoka69/estudio)** | Web interactiva para repasar evaluaciones teóricas de forma didáctica y enfocada en retención. | `HTML` `JavaScript` `API` | [estudio-five.vercel.app](https://estudio-five.vercel.app) |
-| **[Conduccion](https://github.com/hizoka69/Conduccion)** | Simulador en Python de 3 exámenes de conducción con asistente IA que explica los errores. | `Python` `IA` | — |
+
+
 
 ## Stack y herramientas
 
@@ -93,6 +91,6 @@
 [![Catálogo Hzz Parfum](https://img.shields.io/badge/Cat%C3%A1logo-hizoka69.github.io-1e293b?style=for-the-badge)](https://hizoka69.github.io/)
 
 <br>
-<sub>Hizoka · Chile</sub>
+<sub>Joaquín Hernández · Chile</sub>
 
 </div>

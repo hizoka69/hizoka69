@@ -50,8 +50,6 @@
 | **[Hzz Parfum](https://hizoka69.github.io/)** | Catálogo web interactivo para mi emprendimiento de perfumes con filtros, modo oscuro, fichas de notas olfativas y cotización en PDF (`jsPDF`). | `HTML` `CSS` `JavaScript` `jsPDF` | [hizoka69.github.io](https://hizoka69.github.io/) |
 | **[ucm-staff-portal](https://github.com/hizoka69/ucm-staff-portal)** | Portal web full-stack con frontend en React/Vite, backend en Python y base de datos SQL. | `React` `Vite` `Python` `SQL` | [ucm-staff-portal.vercel.app](https://ucm-staff-portal.vercel.app) |
 
-
-
 ## Stack y herramientas
 
 **Lenguajes**
@@ -77,10 +75,26 @@
 **Bases de datos e Infraestructura**
 
 ![Oracle](https://img.shields.io/badge/Oracle_DB-1e293b?style=flat-square&labelColor=F80000)
+![Render](https://img.shields.io/badge/Render-1e293b?style=flat-square&logo=render&logoColor=46E3B7)
+![Vercel](https://img.shields.io/badge/Vercel-1e293b?style=flat-square&logo=vercel&logoColor=ffffff)
 ![Git](https://img.shields.io/badge/Git-1e293b?style=flat-square&logo=git&logoColor=F05032)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1e293b?style=flat-square&logo=githubactions&logoColor=2088FF)
-![Vercel](https://img.shields.io/badge/Vercel-1e293b?style=flat-square&logo=vercel&logoColor=ffffff)
 ![Linux](https://img.shields.io/badge/Linux-1e293b?style=flat-square&logo=linux&logoColor=FCC624)
+
+## Estadísticas
+
+<div align="center">
+
+<p>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=hizoka69&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub de Joaquín Hernández" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hizoka69&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados por Joaquín Hernández" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com/?user=hizoka69&theme=tokyonight&hide_border=true" alt="Racha de contribuciones en GitHub de Joaquín Hernández" />
+</p>
+
+</div>
 
 ## Redes y contacto
 
